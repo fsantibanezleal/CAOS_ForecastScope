@@ -1,5 +1,5 @@
 {
-  "scope": "Machine paths only are replaced by source/installed module identifiers; no numeric observation or original module digest changes. Dependent receipt SHA links are refreshed to the portable bytes. Original raw receipts remain associated with their original execution; this is not a new numerical run.",
+  "scope": "Machine paths are replaced by source/installed module identifiers without changing numeric observations or the original execution module digests. Dependent receipt SHA links are refreshed to portable bytes. The current docs/validation.json additionally records the separately reviewed IAAFT docstring-only source identity and post_review_hygiene notes; docs/backend-units-0.1.5/docstring-equivalence.json proves its numerical AST unchanged. Original execution seals keep their original source digests. This is not a new numerical run.",
   "raw_source_commit": "ba0241ff15db2d6a5c1f9861a2af188f14199613",
   "numeric_observations_identical": true,
   "receipts": [
