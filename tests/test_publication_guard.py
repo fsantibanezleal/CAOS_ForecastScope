@@ -12,6 +12,7 @@ import textwrap
 import urllib.error
 import zipfile
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
@@ -158,7 +159,7 @@ def test_actual_existing_publication_decision_does_not_blindly_skip_or_upload(tm
     wheel["url"], sdist["url"] = "https://example.invalid/wheel", "https://example.invalid/source"
     record = {"info": {"name": "forecastscope", "version": "0.1.5"}, "urls": [wheel, sdist]}
 
-    def read(url):
+    def read(url, **_kwargs):
         if url.endswith("/json"):
             if state in ("missing", "lookup-failure"):
                 raise urllib.error.HTTPError(url, 404 if state == "missing" else 503, "fixture", {}, None)
@@ -168,7 +169,14 @@ def test_actual_existing_publication_decision_does_not_blindly_skip_or_upload(tm
     output = tmp_path / "github-output"
     monkeypatch.setattr(PUBLICATION, "__file__", str(folder / "tools/check_existing_release.py"))
     monkeypatch.setattr(PUBLICATION, "read_url", read)
-    monkeypatch.setattr(sys, "argv", ["check_existing_release.py", "--github-output", str(output)])
+    def unexpected_wait(_seconds):
+        raise AssertionError("This admission failure must not be retried")
+    monkeypatch.setattr(PUBLICATION, "time", SimpleNamespace(
+        monotonic=PUBLICATION.time.monotonic, sleep=unexpected_wait))
+    arguments = ["check_existing_release.py", "--github-output", str(output)]
+    if state == "different-wheel":
+        arguments.append("--require-published")
+    monkeypatch.setattr(sys, "argv", arguments)
     if state in ("different-wheel", "lookup-failure"):
         with pytest.raises(ValueError if state == "different-wheel" else urllib.error.HTTPError):
             PUBLICATION.main()
@@ -176,3 +184,82 @@ def test_actual_existing_publication_decision_does_not_blindly_skip_or_upload(tm
     else:
         PUBLICATION.main()
         assert output.read_text(encoding="utf-8") == f"published={str(state == 'exact').lower()}\n"
+
+
+@pytest.mark.parametrize("misses", [0, 1, 11])
+def test_post_upload_visibility_waits_only_until_public_json_is_ready(monkeypatch, misses):
+    calls = []
+    waits = []
+    clock = [0]
+
+    def read(url, **kwargs):
+        assert 0 < kwargs["timeout"] <= 60 - clock[0]
+        calls.append(url)
+        if len(calls) <= misses:
+            raise urllib.error.HTTPError(url, 404, "not visible yet", {}, None)
+        return b'{"visible":true}'
+
+    def wait(seconds):
+        waits.append(seconds)
+        clock[0] += seconds
+
+    monkeypatch.setattr(PUBLICATION, "read_url", read)
+    monkeypatch.setattr(PUBLICATION, "time", SimpleNamespace(monotonic=lambda: clock[0], sleep=wait))
+    assert PUBLICATION.registry_record("0.1.5", True) == {"visible": True}
+    assert len(calls) == misses + 1
+    assert waits == [5] * misses
+
+
+def test_post_upload_visibility_budget_stops_at_sixty_seconds(monkeypatch):
+    calls = []
+    waits = []
+    clock = [0]
+
+    def read(url, **_kwargs):
+        calls.append(url)
+        raise urllib.error.HTTPError(url, 404, "not visible", {}, None)
+
+    def wait(seconds):
+        waits.append(seconds)
+        clock[0] += seconds
+
+    monkeypatch.setattr(PUBLICATION, "read_url", read)
+    monkeypatch.setattr(PUBLICATION, "time", SimpleNamespace(monotonic=lambda: clock[0], sleep=wait))
+    with pytest.raises(ValueError, match="absent"):
+        PUBLICATION.registry_record("0.1.5", True)
+    assert len(calls) == 12 and sum(waits) == clock[0] == 60
+
+
+@pytest.mark.parametrize("status", [403, 429, 503])
+def test_other_registry_errors_fail_without_a_visibility_retry(monkeypatch, status):
+    calls = []
+    waits = []
+
+    def read(url, **_kwargs):
+        calls.append(url)
+        raise urllib.error.HTTPError(url, status, "other error", {}, None)
+
+    monkeypatch.setattr(PUBLICATION, "read_url", read)
+    monkeypatch.setattr(PUBLICATION, "time", SimpleNamespace(
+        monotonic=PUBLICATION.time.monotonic, sleep=waits.append))
+    with pytest.raises(urllib.error.HTTPError):
+        PUBLICATION.registry_record("0.1.5", True)
+    assert len(calls) == 1 and not waits
+
+
+def test_registry_request_time_consumes_the_same_visibility_budget(monkeypatch):
+    clock = [0]
+    calls = []
+
+    def read(url, timeout):
+        assert timeout <= 60 - clock[0]
+        calls.append(url)
+        clock[0] += 10
+        raise urllib.error.HTTPError(url, 404, "slow not-found response", {}, None)
+
+    monkeypatch.setattr(PUBLICATION, "read_url", read)
+    monkeypatch.setattr(PUBLICATION, "time", SimpleNamespace(
+        monotonic=lambda: clock[0], sleep=lambda seconds: clock.__setitem__(0, clock[0] + seconds)))
+    with pytest.raises(ValueError, match="absent"):
+        PUBLICATION.registry_record("0.1.5", True)
+    assert len(calls) == 4 and clock[0] == 60

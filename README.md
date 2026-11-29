@@ -98,3 +98,9 @@ Matrix profiles likewise mark an exactly constant input unavailable. Hurst
 backend failures restore the caller's NumPy error policy before fallback.
 These are bounded numerical corrections, not a fresh scientific study or a
 claim of invariance for every ill-conditioned input and diagnostic backend.
+
+The [verified 0.1.5 publication](docs/publication-0.1.5.json) binds the public
+wheel and source package to the released Git tree. The immutable
+[software archive](https://doi.org/10.5281/zenodo.24664158) contains that exact
+`v0.01.005` source; its complete member comparison is recorded
+[separately](docs/software-archive-0.1.5.json).

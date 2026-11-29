@@ -1,9 +1,9 @@
 {
-  "state": "final source+built-wheel author and independent grouped acceptance passed; remote release and official wheel gates pending",
+  "state": "Original grouped numerical controls retained; current publicPyPI source identity, independent official-wheel execution and single-concept software archive verified",
   "version": "0.1.5",
   "checks": [
     {
-      "check": "source-tests.xml",
+      "check": "original grouped source-tests.xml",
       "passed": 196,
       "errors": 0,
       "failures": 0,
@@ -13,7 +13,7 @@
       "sha256": "52132b961142795316d741a79f0621643c75fbc8ccc9d97a3933838c9f2efd0f"
     },
     {
-      "check": "built-wheel-tests.xml",
+      "check": "original grouped built-wheel-tests.xml",
       "passed": 196,
       "errors": 0,
       "failures": 0,
@@ -92,11 +92,7 @@
     "scope": "Eleven diagnostic families, observed-scale backend fits, exactconstant normalized inference and global numerical state. Finite controls only."
   },
   "scope": "Numerical diagnostic boundaries and explicit unavailable policies. Forecasting algorithms and retained published studies unchanged. Undefined-input distribution fields now null where no inferential verdict is defined.",
-  "release_blockers": [
-    "Feature/develop/main remote CI and promotions",
-    "Zenodo GitHub integration ready before actual newest GitHub release",
-    "Trusted PyPI publication and independent official wheel controls"
-  ],
+  "release_blockers": [],
   "historical_validation": [
     "docs/validation-0.1.0.json",
     "docs/validation-0.1.2.json",
@@ -111,6 +107,7 @@
   "post_review_hygiene": {
     "machine_path_policy": "docs/backend-units-0.1.5/portable-receipts.json",
     "IAAFT_docstring_equivalence": "docs/backend-units-0.1.5/docstring-equivalence.json",
-    "scope": "Only documentation and receipt metadata changed after original196source/196wheel controls. Their original execution identities remain in the seals; current wheel and release guards are checked separately."
-  }
+    "scope": "Original196source/196built-wheel execution identities remain in their seals. Later doc-onlyAST equivalence, portablemetadata and current publication verification are separate; consult the current publication receipt."
+  },
+  "current_publication_receipt": "docs/publication-0.1.5.json"
 }

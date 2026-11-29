@@ -73,10 +73,39 @@ def verify_artifact(info, payload, version, expected):
             "bytes": len(payload), "exact_module_count": len(modules)}
 
 
-def read_url(url):
+def read_url(url, timeout=45):
     request = urllib.request.Request(url, headers={"User-Agent": "ForecastScope-publication-verification"})
-    with urllib.request.urlopen(request, timeout=45) as response:
+    with urllib.request.urlopen(request, timeout=timeout) as response:
         return response.read()
+
+
+def registry_record(version, require_published):
+    """Wait at most sixty seconds only for post-upload registry visibility.
+
+    A preflight404 still means no publication. Network errors, other statuses,
+    malformed metadata and artifact/source mismatches are never hidden by retry.
+    """
+    deadline = time.monotonic() + 60 if require_published else None
+    last_error = None
+    for attempt in range(13 if require_published else 1):
+        remaining = deadline - time.monotonic() if deadline is not None else None
+        if remaining is not None and remaining <= 0:
+            raise ValueError("Required public package version is absent") from last_error
+        try:
+            url = f"https://pypi.org/pypi/forecastscope/{version}/json"
+            payload = read_url(url, timeout=min(45, remaining)) if require_published else read_url(url)
+            return json.loads(payload)
+        except urllib.error.HTTPError as error:
+            if error.code != 404:
+                raise
+            if not require_published:
+                return None
+            last_error = error
+            remaining = deadline - time.monotonic()
+            if attempt == 12 or remaining <= 0:
+                raise ValueError("Required public package version is absent") from error
+            time.sleep(min(5, remaining))
+    raise AssertionError("Registry visibility loop exhausted without a result")
 
 
 def main():
@@ -91,19 +120,7 @@ def main():
         raise ValueError("Only forecastscope publication is supported")
     version = project["version"]
     result = {"package": "forecastscope", "version": version, "published": False}
-    for attempt in range(6 if args.require_published else 1):
-        try:
-            record = json.loads(read_url(f"https://pypi.org/pypi/forecastscope/{version}/json"))
-            break
-        except urllib.error.HTTPError as error:
-            if error.code != 404:
-                raise
-            if args.require_published and attempt < 5:
-                time.sleep(2)
-            elif args.require_published:
-                raise ValueError("Required public package version is absent") from error
-            else:
-                record = None
+    record = registry_record(version, args.require_published)
     if record is not None:
         if record["info"]["name"] != "forecastscope" or record["info"]["version"] != version:
             raise ValueError("Public registry identity mismatch")
