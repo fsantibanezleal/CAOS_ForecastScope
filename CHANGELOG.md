@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.01.005] - 2026-11-22
+## [0.01.005] - 2026-11-29
 
 - Condition KPSS differencing recommendations on dimensionless deviations from the original prefix, rather than treating small measured values as constant via an absolute tolerance. Exact constants need no differences; accumulated floating arithmetic noise after differencing is not tested as a new process.
 - Route stationarity's seasonal-strength recommendation through the canonical reviewed seasonal helper, including its exact-constant policy. This removes the divergent duplicate implementation.
@@ -9,6 +9,7 @@
 - Refuse normalized inference on exactly constant inputs where it is undefined. Distribution reports retain raw levels and a flat QQ line while returning null shape/complexity verdicts and explicit unavailable KDE/catch22 panels; invalid BDS outputs cannot become an IID decision. Validate DCCA on the shared prefix actually used.
 - Restore NumPy's caller error policy even when the Hurst backend changes it before failing.
 - Add scale/translation, exact-constant, tiny-process, component-identity and complete-report controls. Forecasting algorithms and retained published studies are unchanged; undefined-input diagnostic fields explicitly use unavailable/null conventions.
+- Admit manual publication only from the current promoted tag; verify an existing public wheel and source package before accepting an idempotent release. Keep receipt paths portable and distinguish exact IAAFT amplitude ranks from its approximate finite-iteration spectrum.
 
 ## 0.01.004 - 2026-11-22
 

@@ -29,11 +29,11 @@
     "independent-pair-cost-regime-controls.py": "77ff019f5d835cb04659e4cecfa0a7757a82dc4e6480c4bd92aa695d107f60e5"
   },
   "receipts_sha256": {
-    "C7-provider15-grouped-source-green.json": "33e9b6bc7a3895770cfd9a2a67abd479c68ca9b1c83e1694c1089ef283111886",
-    "C8-provider15-grouped-source-green.json": "ecee7045ebafe5d530051fcba95d5381b5b8d3ca2efde3ab71bc93ca6a5bf230",
-    "C9-C10-C14-provider15-source-controls.json": "15cb9bed379396083a51056622d51391b12285ed6aa7f227fe79a28c46cfe1fa",
-    "four-family-provider15-source-controls.json": "85d39b474d6d8950012a85f7de682b1bfebd5add6439abd8c3640bb7cef91549",
-    "nonlinear-seasonality-provider15-source-controls.json": "40ff83ad61ffd27c7e61d3ee1061090060fb8afba26b1ee70649059256787984"
+    "C7-provider15-grouped-source-green.json": "719b573e035449c7165b3462cc5f7a4bfefa1c6b74cf192a74a6c01dc488bc3c",
+    "C8-provider15-grouped-source-green.json": "bed3dd39b17179124facf25f0ebb1ad198a84f063302082ee4fb202d5807dd64",
+    "C9-C10-C14-provider15-source-controls.json": "2c08bfa4dc17d468c396dbbf70831cb665fbd514174aafcd45c47c491ef7a7a8",
+    "four-family-provider15-source-controls.json": "f0f7e0d6cfd7a1fd21968f5f07c22c27f307a39da98763d44b15e4622d20a1de",
+    "nonlinear-seasonality-provider15-source-controls.json": "b375e3af76ce3935d60bcb27dfd1d68ab4a2e1bd747a5b1c28101522c273ec7b"
   },
   "independent_targeted_tests": 58,
   "boundaries": [

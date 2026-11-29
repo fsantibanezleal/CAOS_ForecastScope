@@ -2,8 +2,8 @@
   "state": "independent-observations",
   "version": "0.1.5",
   "sources": {
-    "D:\\_Temp\\chronoscope-20261122\\built-forecastscope-0.1.5-final\\forecastscope\\diagnostics\\nonlinear.py": "8cf0fd024707ecfdbe17421b28bf40a931b9427ac71243816e2a1a2b91a275cb",
-    "D:\\_Temp\\chronoscope-20261122\\built-forecastscope-0.1.5-final\\forecastscope\\diagnostics\\seasonality.py": "99cb97f3d1d9d06e813e9f14556470cb9df7ca207068702f6ef38c4e9b9b8c67"
+    "installed:forecastscope/diagnostics/nonlinear.py": "8cf0fd024707ecfdbe17421b28bf40a931b9427ac71243816e2a1a2b91a275cb",
+    "installed:forecastscope/diagnostics/seasonality.py": "99cb97f3d1d9d06e813e9f14556470cb9df7ca207068702f6ef38c4e9b9b8c67"
   },
   "nonlinear_constants": [
     {

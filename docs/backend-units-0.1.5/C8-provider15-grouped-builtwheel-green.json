@@ -1,7 +1,7 @@
 {
   "state": "pass",
   "distribution_version": "0.1.5",
-  "source": "D:\\_Temp\\chronoscope-20261122\\built-forecastscope-0.1.5-final\\forecastscope\\diagnostics\\stationarity.py",
+  "source": "installed:forecastscope/diagnostics/stationarity.py",
   "source_sha256": "33da7c4c2b4f1426731a620becf5b1a2b6e9896dc98c8716298aed0ddce6090e",
   "full_report_contexts": 3,
   "backend_regression_contexts": 42,

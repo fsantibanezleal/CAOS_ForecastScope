@@ -41,7 +41,7 @@
       "state": "pass",
       "targeted_tests": 58,
       "receipt": "docs/backend-units-0.1.5/independent-source-seal.json",
-      "sha256": "6256734ca31c6349dbc20d35544ea40ca2e22a24349f8c540abd15f3abb9b837"
+      "sha256": "97f6192aeec50b4bd3b2ddd6d81c70cf90d58b3d699fc038d04caf90c76df07e"
     },
     {
       "check": "independent final grouped built-wheel acceptance",
@@ -51,7 +51,7 @@
       "numeric_fields_matching_source": 7363,
       "maximum_numeric_difference": 0,
       "receipt": "docs/backend-units-0.1.5/independent-built-wheel-seal.json",
-      "sha256": "98a9dcbdfc31bb175d077788f21490f87538f400b8742a78cd13a26c95377a88"
+      "sha256": "1f85f1efb7512dbf196f9d7c987c142621fa1b7b0ebd9eb45ce469cc4e8f1872"
     }
   ],
   "source_sha256": {
@@ -67,7 +67,7 @@
     "src/forecastscope/diagnostics/distribution.py": "91b933359db44f7e4437c002827aa1a1a1b72600e0dadb4fdf3a45332f44f963",
     "src/forecastscope/diagnostics/filters.py": "52964f974a068fed308d93bbc0aa2bfb7974efecbc991f91d80f05243c6bab4a",
     "src/forecastscope/diagnostics/fractal.py": "e8919bbccf9fabfb6d1670e08d48334a4f90d105869e068b1dc9df1a320a2555",
-    "src/forecastscope/diagnostics/nonlinear.py": "8cf0fd024707ecfdbe17421b28bf40a931b9427ac71243816e2a1a2b91a275cb",
+    "src/forecastscope/diagnostics/nonlinear.py": "1b264c6564ac48addc04015dad4d340f9513e21e0b9730e869fc2fdecfb80926",
     "src/forecastscope/diagnostics/seasonality.py": "99cb97f3d1d9d06e813e9f14556470cb9df7ca207068702f6ef38c4e9b9b8c67",
     "src/forecastscope/diagnostics/sequence.py": "9a6779ea608e01cc908dd99c4a65298ab3766e1e500e04c9a306f5d07ed1c717",
     "src/forecastscope/diagnostics/stationarity.py": "33da7c4c2b4f1426731a620becf5b1a2b6e9896dc98c8716298aed0ddce6090e",
@@ -78,13 +78,13 @@
     "tests/test_observable_units.py": "0df06715270aa3b4b33ca72f674d4492459b39c049254ddbbd21f22114e0cf51"
   },
   "bounded_backend_receipts": {
-    "docs/backend-units-0.1.5/built-wheel-identity.json": "1c49b47d9f4a735818f08f2dc3bd38762ee7866119a66096d1a21fddda573564",
+    "docs/backend-units-0.1.5/built-wheel-identity.json": "f7626ab4d735fb5dc9b13f862b0075c14ab0cdfb19639b092c4779ea04232667",
     "docs/backend-units-0.1.5/C12-complexity-provider14-red-controls.json": "747197793724ef0e7d1e3e5d04f81fe2c3ad70f69fbbced6c467247c36b0e21c",
-    "docs/backend-units-0.1.5/C9-C10-provider14-red-controls.json": "be12fdb9b23891c2349b2774f7b6a8bff40f24e64feae7a0bbf8d8c88472b5fd",
+    "docs/backend-units-0.1.5/C9-C10-provider14-red-controls.json": "1afa7134147a7e1f58f80c38698444810445abaabe7e8208c27350244eb36912",
     "docs/backend-units-0.1.5/fixtures.json": "1725662ad6e3eeda51ae4adf71c2d469254dbaca5fa47e94d230fea02dfc29af",
-    "docs/backend-units-0.1.5/four-family-provider14-unit-controls.json": "309490aa9c8227b0099764c94b135b8a405b7a102013e055589117167d1aabfe",
-    "docs/backend-units-0.1.5/nonlinear-seasonality-provider14-controls.json": "b79392eec38c267d4760191d68a43e653a64f1ab5b3bd6b67508ff02a5a7b04a",
-    "docs/backend-units-0.1.5/pair-cost-regime-provider14-red-controls.json": "3295a4e6f4e42ce21ebaa0f697757069f902d2d9cc133929171ccc7bf78a7fa2"
+    "docs/backend-units-0.1.5/four-family-provider14-unit-controls.json": "3a647a87abf7c62714254ed460b140c6c0a18e98053b927172a69d69ff6ceda8",
+    "docs/backend-units-0.1.5/nonlinear-seasonality-provider14-controls.json": "f28707a2035e2bd41fc6e81f4d443805962a2343a6561390675fc41940f17d7e",
+    "docs/backend-units-0.1.5/pair-cost-regime-provider14-red-controls.json": "ff6029cc49a4750500e861406204cd96c3cf7287f61f4fc4d292fbd922199fef"
   },
   "historical_c7_c8_candidate_receipts": "docs/stationarity-units-0.1.5 (earlier C7/C8-only candidate; superseded wheel7e70... is not the final grouped wheel)",
   "bounded_search": {
@@ -107,5 +107,10 @@
     "0.15.18": "pass",
     "0.16.10": "pass",
     "change": "Explicit stronger consistent rule set; only new-test import ordering changed; numerical module identities retained"
+  },
+  "post_review_hygiene": {
+    "machine_path_policy": "docs/backend-units-0.1.5/portable-receipts.json",
+    "IAAFT_docstring_equivalence": "docs/backend-units-0.1.5/docstring-equivalence.json",
+    "scope": "Only documentation and receipt metadata changed after original196source/196wheel controls. Their original execution identities remain in the seals; current wheel and release guards are checked separately."
   }
 }

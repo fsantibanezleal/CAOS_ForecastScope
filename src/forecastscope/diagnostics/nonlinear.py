@@ -185,10 +185,10 @@ def _runs(v: np.ndarray) -> list[int]:
 
 
 def iaaft_surrogate(x, n_iter: int = 100, seed: int = 0) -> np.ndarray:
-    """One IAAFT surrogate: same amplitude distribution AND power spectrum, but linearized dynamics.
+    """One finite-iteration IAAFT surrogate with exact amplitude ranks and approximate spectrum.
 
-    Schreiber & Schmitz 1996. If a nonlinear statistic on the data differs from an ensemble of these
-    surrogates, the difference is genuine nonlinear structure, not an artifact of the spectrum/distribution.
+    Schreiber & Schmitz 1996. A statistic's difference from a surrogate ensemble requires a specified
+    surrogate null and uncertainty assessment. It does not by itself establish nonlinear structure or chaos.
     """
     a = _clean(x)
     rng = np.random.default_rng(seed)

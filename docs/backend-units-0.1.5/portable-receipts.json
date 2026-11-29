@@ -1,0 +1,152 @@
+{
+  "scope": "Machine paths are replaced by source/installed module identifiers without changing numeric observations or the original execution module digests. Dependent receipt SHA links are refreshed to portable bytes. The current docs/validation.json additionally records the separately reviewed IAAFT docstring-only source identity and post_review_hygiene notes; docs/backend-units-0.1.5/docstring-equivalence.json proves its numerical AST unchanged. Original execution seals keep their original source digests. This is not a new numerical run.",
+  "raw_source_commit": "ba0241ff15db2d6a5c1f9861a2af188f14199613",
+  "numeric_observations_identical": true,
+  "receipts": [
+    {
+      "path": "docs/backend-units-0.1.5/built-wheel-identity.json",
+      "raw_sha256": "1c49b47d9f4a735818f08f2dc3bd38762ee7866119a66096d1a21fddda573564",
+      "portable_sha256": "f7626ab4d735fb5dc9b13f862b0075c14ab0cdfb19639b092c4779ea04232667",
+      "numeric_projection_sha256": "666781568eca9cc41e048ab2668c0199395bfa185a0c41d4d666ee9553282a17"
+    },
+    {
+      "path": "docs/backend-units-0.1.5/C7-provider15-grouped-builtwheel-green.json",
+      "raw_sha256": "c9cdd3be0291aaff9a77947dc534bc9fe4810652e654822c5eaee6c087f53e8e",
+      "portable_sha256": "8c63e6e48fb0a0516d397e77582f4db0e33fb3d5f9fe7783b7538a92616b7a79",
+      "numeric_projection_sha256": "88c8b25e1489141dd1e4f4b43d3a77f21e0f784828b1535cf775bb4dcff3ca02"
+    },
+    {
+      "path": "docs/backend-units-0.1.5/C7-provider15-grouped-source-green.json",
+      "raw_sha256": "33e9b6bc7a3895770cfd9a2a67abd479c68ca9b1c83e1694c1089ef283111886",
+      "portable_sha256": "719b573e035449c7165b3462cc5f7a4bfefa1c6b74cf192a74a6c01dc488bc3c",
+      "numeric_projection_sha256": "88c8b25e1489141dd1e4f4b43d3a77f21e0f784828b1535cf775bb4dcff3ca02"
+    },
+    {
+      "path": "docs/backend-units-0.1.5/C8-provider15-grouped-builtwheel-green.json",
+      "raw_sha256": "96e63aba7c54f8ba26dddb6194e11f95b4300e88f8c04c2fcfea38324b06fd25",
+      "portable_sha256": "bfb6def932821a7c08573cd5ae76535eeca19a282eae9ef2060f3d27d6b24bfa",
+      "numeric_projection_sha256": "69bf86be71c7d02b77659669bd2a189fdf3ad2ce817a2d86492134c23087d72d"
+    },
+    {
+      "path": "docs/backend-units-0.1.5/C8-provider15-grouped-source-green.json",
+      "raw_sha256": "ecee7045ebafe5d530051fcba95d5381b5b8d3ca2efde3ab71bc93ca6a5bf230",
+      "portable_sha256": "bed3dd39b17179124facf25f0ebb1ad198a84f063302082ee4fb202d5807dd64",
+      "numeric_projection_sha256": "69bf86be71c7d02b77659669bd2a189fdf3ad2ce817a2d86492134c23087d72d"
+    },
+    {
+      "path": "docs/backend-units-0.1.5/C9-C10-C14-provider15-builtwheel-controls.json",
+      "raw_sha256": "53526657a3e58e38ff4c112a0d120a4ac5e305267660470dd149bb4562463d4b",
+      "portable_sha256": "01bc32590540a31d483f1b9f54efdad0445da224290b0ed22defb9894d7e9cc1",
+      "numeric_projection_sha256": "82eeb1e9bf7a8890d264716e302c25c8996b7fc0b7ff2004e8e5c05943272d09"
+    },
+    {
+      "path": "docs/backend-units-0.1.5/C9-C10-C14-provider15-source-controls.json",
+      "raw_sha256": "15cb9bed379396083a51056622d51391b12285ed6aa7f227fe79a28c46cfe1fa",
+      "portable_sha256": "2c08bfa4dc17d468c396dbbf70831cb665fbd514174aafcd45c47c491ef7a7a8",
+      "numeric_projection_sha256": "82eeb1e9bf7a8890d264716e302c25c8996b7fc0b7ff2004e8e5c05943272d09"
+    },
+    {
+      "path": "docs/backend-units-0.1.5/C9-C10-provider14-red-controls.json",
+      "raw_sha256": "be12fdb9b23891c2349b2774f7b6a8bff40f24e64feae7a0bbf8d8c88472b5fd",
+      "portable_sha256": "1afa7134147a7e1f58f80c38698444810445abaabe7e8208c27350244eb36912",
+      "numeric_projection_sha256": "a63f9eb69f55b2eef6a0c5b6d9899a69336ca89c3884de3540407abee1636dae"
+    },
+    {
+      "path": "docs/backend-units-0.1.5/four-family-provider14-unit-controls.json",
+      "raw_sha256": "309490aa9c8227b0099764c94b135b8a405b7a102013e055589117167d1aabfe",
+      "portable_sha256": "3a647a87abf7c62714254ed460b140c6c0a18e98053b927172a69d69ff6ceda8",
+      "numeric_projection_sha256": "186b900e62b14675d3c0b005b835c480a1a6ff91a67fe472df8128ab6ba39831"
+    },
+    {
+      "path": "docs/backend-units-0.1.5/four-family-provider15-builtwheel-controls.json",
+      "raw_sha256": "9d53b7646758b090afc58e3e8a52ef63d4b64448990285fb83cb2c01aa60fa65",
+      "portable_sha256": "55a018c99618a8041c5648047c0348e9db0c863a99de6ad4603f5b186c0c7e48",
+      "numeric_projection_sha256": "76b9b7c129bfe20fd44f8d9fbb1ba338583b52cae1ff00b2a13e9e10d62c4572"
+    },
+    {
+      "path": "docs/backend-units-0.1.5/four-family-provider15-source-controls.json",
+      "raw_sha256": "85d39b474d6d8950012a85f7de682b1bfebd5add6439abd8c3640bb7cef91549",
+      "portable_sha256": "f0f7e0d6cfd7a1fd21968f5f07c22c27f307a39da98763d44b15e4622d20a1de",
+      "numeric_projection_sha256": "76b9b7c129bfe20fd44f8d9fbb1ba338583b52cae1ff00b2a13e9e10d62c4572"
+    },
+    {
+      "path": "docs/backend-units-0.1.5/independent-built-wheel-seal.json",
+      "raw_sha256": "98a9dcbdfc31bb175d077788f21490f87538f400b8742a78cd13a26c95377a88",
+      "portable_sha256": "1f85f1efb7512dbf196f9d7c987c142621fa1b7b0ebd9eb45ce469cc4e8f1872",
+      "numeric_projection_sha256": "293145e631687800d3d11735078576474bf0a123b3c77aff330dc77dd1accf67"
+    },
+    {
+      "path": "docs/backend-units-0.1.5/independent-source-seal.json",
+      "raw_sha256": "6256734ca31c6349dbc20d35544ea40ca2e22a24349f8c540abd15f3abb9b837",
+      "portable_sha256": "97f6192aeec50b4bd3b2ddd6d81c70cf90d58b3d699fc038d04caf90c76df07e",
+      "numeric_projection_sha256": "1875650bd0e48ead2b9889fac7e9a4b7004930a0126bd116571e9bab8724b741"
+    },
+    {
+      "path": "docs/backend-units-0.1.5/nonlinear-seasonality-provider14-controls.json",
+      "raw_sha256": "b79392eec38c267d4760191d68a43e653a64f1ab5b3bd6b67508ff02a5a7b04a",
+      "portable_sha256": "f28707a2035e2bd41fc6e81f4d443805962a2343a6561390675fc41940f17d7e",
+      "numeric_projection_sha256": "5487ed19d5fc12da63849426e74dd0bc1e6780ec55155d95c441fbf2949c366f"
+    },
+    {
+      "path": "docs/backend-units-0.1.5/nonlinear-seasonality-provider15-builtwheel-controls.json",
+      "raw_sha256": "00141d837c4553e919fd7fcf7fe4183cb2fd44178bc503e410ceb723208a1f47",
+      "portable_sha256": "a7b43a2e7243b74552ac3a6eb9af36db65e1740276c0eab46c9d7cc08ed71cb6",
+      "numeric_projection_sha256": "3c9307b6f6b2ff55d5950ea6c3cc24c330ed051d8f85efd171e3b14634f4a38d"
+    },
+    {
+      "path": "docs/backend-units-0.1.5/nonlinear-seasonality-provider15-source-controls.json",
+      "raw_sha256": "40ff83ad61ffd27c7e61d3ee1061090060fb8afba26b1ee70649059256787984",
+      "portable_sha256": "b375e3af76ce3935d60bcb27dfd1d68ab4a2e1bd747a5b1c28101522c273ec7b",
+      "numeric_projection_sha256": "3c9307b6f6b2ff55d5950ea6c3cc24c330ed051d8f85efd171e3b14634f4a38d"
+    },
+    {
+      "path": "docs/backend-units-0.1.5/pair-cost-regime-provider14-red-controls.json",
+      "raw_sha256": "3295a4e6f4e42ce21ebaa0f697757069f902d2d9cc133929171ccc7bf78a7fa2",
+      "portable_sha256": "ff6029cc49a4750500e861406204cd96c3cf7287f61f4fc4d292fbd922199fef",
+      "numeric_projection_sha256": "191a942dbc0c83a9ec65624996047d13600677e223a92972fac8b2b80fb2bf47"
+    },
+    {
+      "path": "docs/stationarity-units-0.1.5/C7-provider14-red-controls.json",
+      "raw_sha256": "387537bb27d4f63223cc3375e0f63d8153ba7b2503526e38d7b6ebbddee9842a",
+      "portable_sha256": "a8214f109f8d901aa94e890f2e3bf2c87c6eab7726cff0b4e918bb844633c808",
+      "numeric_projection_sha256": "3721d88b5083ecfe4e349803701fb489ab5fe12c8c09f07d9ead0183ca26155d"
+    },
+    {
+      "path": "docs/stationarity-units-0.1.5/C7-provider15-builtwheel-green-controls.json",
+      "raw_sha256": "3a469acee99fbdd1d38155b02a77d2853eaa2d0cfcf0713455e59b60e306ab01",
+      "portable_sha256": "d8ca9dde2c9d4eb4baed68ea5ef94834650e5b4affae330db7601687f5d54f2c",
+      "numeric_projection_sha256": "88c8b25e1489141dd1e4f4b43d3a77f21e0f784828b1535cf775bb4dcff3ca02"
+    },
+    {
+      "path": "docs/stationarity-units-0.1.5/C7-provider15-final-source-green-controls.json",
+      "raw_sha256": "fe90ae258f9799e6eca4a9f5e80fba9e7636646aaa8ec77b3c44b0e5f3e1e685",
+      "portable_sha256": "68d4b9755df4db9839e1897324440c027061891e8f10a0ef96bd1afdddc91985",
+      "numeric_projection_sha256": "88c8b25e1489141dd1e4f4b43d3a77f21e0f784828b1535cf775bb4dcff3ca02"
+    },
+    {
+      "path": "docs/stationarity-units-0.1.5/C8-provider14-dfgls-red-controls.json",
+      "raw_sha256": "c1c900f19e5f1b95337e544db6c45770e000831963a570b6054908ba3f1e987f",
+      "portable_sha256": "89f07485293cd08a181876092ea13d09432c2ba753a30f6c7a175e545e1684c7",
+      "numeric_projection_sha256": "3950d75a95dac8c322a808b3bb27019c4601c5f258260f1d660fc8bb71185813"
+    },
+    {
+      "path": "docs/stationarity-units-0.1.5/C8-provider15-builtwheel-green-controls.json",
+      "raw_sha256": "88980f8f30675e2acda7e74d34a855e0d12ea99e9c13cbdfd6bdbe9d206c77fd",
+      "portable_sha256": "497913c8544637b87144ae41ed9dcc8287eaae4557c8d1a222fea8e870d1f134",
+      "numeric_projection_sha256": "69bf86be71c7d02b77659669bd2a189fdf3ad2ce817a2d86492134c23087d72d"
+    },
+    {
+      "path": "docs/stationarity-units-0.1.5/C8-provider15-final-source-green-controls.json",
+      "raw_sha256": "065d4bcd27d65aa95ffbf939da4350299d821658db78ab8fe8ea66fa49d30e68",
+      "portable_sha256": "79e5f532b0b36845c0a968cb7da1d976a81d2faf04106de480ac12102094ba5c",
+      "numeric_projection_sha256": "69bf86be71c7d02b77659669bd2a189fdf3ad2ce817a2d86492134c23087d72d"
+    },
+    {
+      "path": "docs/validation.json",
+      "raw_sha256": "c97e7739ca17e5fc1cfa5c4a8507a1de800f2ace76b16987564ac20a1b144d29",
+      "portable_sha256": "d7d56ba47afaf1a99e9ffd34d48df58555db31ca494dfb86ab0f06354680f6f8",
+      "numeric_projection_sha256": "9476a3719523957622587a90156faed6051e9115df5178a96b4098dd4f5926eb"
+    }
+  ],
+  "numeric_projection": "Every numeric/bool/null scalar at its portable JSON pointer; added prose-only metadata has no numerical projection."
+}

@@ -2,10 +2,10 @@
   "state": "independent-observations",
   "version": "0.1.4",
   "sources": {
-    "D:\\_Venvs\\chronoscope\\.venv-product\\Lib\\site-packages\\forecastscope\\diagnostics\\autocorrelation.py": "a05b538d3d89d4a11081ab35e9ff01430157571063a5dae9af65d7127e110552",
-    "D:\\_Venvs\\chronoscope\\.venv-product\\Lib\\site-packages\\forecastscope\\diagnostics\\distribution.py": "39d3ce3d551727d44963bfdbcaae0723f6673639fe83a3267cdef75224b59889",
-    "D:\\_Venvs\\chronoscope\\.venv-product\\Lib\\site-packages\\forecastscope\\diagnostics\\fractal.py": "c4c9752da0abee7d29eec8dd28445b2ebc8d7db49a5264d6e2406019bc3087cc",
-    "D:\\_Venvs\\chronoscope\\.venv-product\\Lib\\site-packages\\forecastscope\\diagnostics\\sequence.py": "a89bc7f5353fa892e99fc76383434bdc9d717d988a6942bc6c44fbe0a891c8da"
+    "installed:forecastscope/diagnostics/autocorrelation.py": "a05b538d3d89d4a11081ab35e9ff01430157571063a5dae9af65d7127e110552",
+    "installed:forecastscope/diagnostics/distribution.py": "39d3ce3d551727d44963bfdbcaae0723f6673639fe83a3267cdef75224b59889",
+    "installed:forecastscope/diagnostics/fractal.py": "c4c9752da0abee7d29eec8dd28445b2ebc8d7db49a5264d6e2406019bc3087cc",
+    "installed:forecastscope/diagnostics/sequence.py": "a89bc7f5353fa892e99fc76383434bdc9d717d988a6942bc6c44fbe0a891c8da"
   },
   "nonconstant": [
     {

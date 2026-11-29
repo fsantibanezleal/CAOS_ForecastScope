@@ -5,6 +5,13 @@ measurement unit or using an exactly constant input. They are generated
 regression fixtures, not new forecasting experiments. Historical studies,
 published distributions and their source bindings are unchanged.
 
+Public receipt paths use `source:forecastscope/...` and
+`installed:forecastscope/...` identifiers rather than machine directories.
+`portable-receipts.json` binds the raw and portable bytes and proves that every
+numeric observation is unchanged. The raw execution identities remain those of
+the recorded runs; refreshing metadata and its dependent hashes is not a new
+execution. `tools/portable_receipts.py` performs the deterministic conversion.
+
 The separate reader first executed the retained `provider14` receipts against
 the actual installed public 0.1.4 wheel. Each receipt records its own runtime,
 source identities and observations. The pair/cost/regime receipt includes exact
