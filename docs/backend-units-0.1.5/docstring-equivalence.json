@@ -1,0 +1,9 @@
+{
+  "scope": "IAAFT documentation correction only; numerical AST unchanged. Original controls retain their original source digests and execution identities; the current package source is separately identified.",
+  "path": "src/forecastscope/diagnostics/nonlinear.py",
+  "prior_source_commit": "ba0241ff15db2d6a5c1f9861a2af188f14199613",
+  "prior_source_sha256": "8cf0fd024707ecfdbe17421b28bf40a931b9427ac71243816e2a1a2b91a275cb",
+  "current_source_sha256": "1b264c6564ac48addc04015dad4d340f9513e21e0b9730e869fc2fdecfb80926",
+  "non_docstring_ast_sha256": "05c55485b41454a933bb679c5fca0a40c618340b9caecaf92f829dd1f0f561b6",
+  "numeric_ast_identical": true
+}

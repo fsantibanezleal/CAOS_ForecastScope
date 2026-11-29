@@ -2,10 +2,10 @@
   "state": "independent-observations",
   "version": "0.1.4",
   "sources": {
-    "D:\\_Venvs\\chronoscope\\.venv-product\\Lib\\site-packages\\forecastscope\\diagnostics\\causality.py": "958d4e55f1d4297c80434091e534e9652a2dc5ddab4116ab876fb8dfef01b457",
-    "D:\\_Venvs\\chronoscope\\.venv-product\\Lib\\site-packages\\forecastscope\\diagnostics\\changepoints.py": "e5bb46ccc417ae4066e1f65a13bc18abadcfc31a9a0d578ffa227b97773cc7d7",
-    "D:\\_Venvs\\chronoscope\\.venv-product\\Lib\\site-packages\\forecastscope\\diagnostics\\filters.py": "12a85b23ab530c1d20a960dc2d97d109d2fc3fda67a82777c56cc3a446487bcc",
-    "D:\\_Venvs\\chronoscope\\.venv-product\\Lib\\site-packages\\forecastscope\\diagnostics\\volatility.py": "24a6f0f394970bed74c967ac898dcca44f0aa963509291b98fead415ad0564e7"
+    "installed:forecastscope/diagnostics/causality.py": "958d4e55f1d4297c80434091e534e9652a2dc5ddab4116ab876fb8dfef01b457",
+    "installed:forecastscope/diagnostics/changepoints.py": "e5bb46ccc417ae4066e1f65a13bc18abadcfc31a9a0d578ffa227b97773cc7d7",
+    "installed:forecastscope/diagnostics/filters.py": "12a85b23ab530c1d20a960dc2d97d109d2fc3fda67a82777c56cc3a446487bcc",
+    "installed:forecastscope/diagnostics/volatility.py": "24a6f0f394970bed74c967ac898dcca44f0aa963509291b98fead415ad0564e7"
   },
   "fixture_f64_sha256": {
     "cause": "d30f944e96b4d5e3eaff1c4c20986073ba7e84a51c84b45174b5e4aebd4665c8",

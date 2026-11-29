@@ -2,10 +2,10 @@
   "state": "independent-observations",
   "version": "0.1.5",
   "sources": {
-    "D:\\_Repos\\Research_Caos\\CAOS_ForecastScope\\src\\forecastscope\\diagnostics\\autocorrelation.py": "6b2109a70adfd2db4881a3673592de95fcfcd33018a3fe4a7419b04b8c1003bd",
-    "D:\\_Repos\\Research_Caos\\CAOS_ForecastScope\\src\\forecastscope\\diagnostics\\distribution.py": "91b933359db44f7e4437c002827aa1a1a1b72600e0dadb4fdf3a45332f44f963",
-    "D:\\_Repos\\Research_Caos\\CAOS_ForecastScope\\src\\forecastscope\\diagnostics\\fractal.py": "e8919bbccf9fabfb6d1670e08d48334a4f90d105869e068b1dc9df1a320a2555",
-    "D:\\_Repos\\Research_Caos\\CAOS_ForecastScope\\src\\forecastscope\\diagnostics\\sequence.py": "9a6779ea608e01cc908dd99c4a65298ab3766e1e500e04c9a306f5d07ed1c717"
+    "source:forecastscope/diagnostics/autocorrelation.py": "6b2109a70adfd2db4881a3673592de95fcfcd33018a3fe4a7419b04b8c1003bd",
+    "source:forecastscope/diagnostics/distribution.py": "91b933359db44f7e4437c002827aa1a1a1b72600e0dadb4fdf3a45332f44f963",
+    "source:forecastscope/diagnostics/fractal.py": "e8919bbccf9fabfb6d1670e08d48334a4f90d105869e068b1dc9df1a320a2555",
+    "source:forecastscope/diagnostics/sequence.py": "9a6779ea608e01cc908dd99c4a65298ab3766e1e500e04c9a306f5d07ed1c717"
   },
   "nonconstant": [
     {

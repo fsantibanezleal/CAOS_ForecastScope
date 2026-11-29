@@ -2,8 +2,8 @@
   "state": "independent-observations",
   "version": "0.1.4",
   "sources": {
-    "D:\\_Venvs\\chronoscope\\.venv-product\\Lib\\site-packages\\forecastscope\\diagnostics\\nonlinear.py": "43c18162dcec215c4806a66d2e0359c8387e51afbada70becdfa180500e07f4e",
-    "D:\\_Venvs\\chronoscope\\.venv-product\\Lib\\site-packages\\forecastscope\\diagnostics\\seasonality.py": "99cb97f3d1d9d06e813e9f14556470cb9df7ca207068702f6ef38c4e9b9b8c67"
+    "installed:forecastscope/diagnostics/nonlinear.py": "43c18162dcec215c4806a66d2e0359c8387e51afbada70becdfa180500e07f4e",
+    "installed:forecastscope/diagnostics/seasonality.py": "99cb97f3d1d9d06e813e9f14556470cb9df7ca207068702f6ef38c4e9b9b8c67"
   },
   "nonlinear_constants": [
     {

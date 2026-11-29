@@ -2,6 +2,12 @@ name: Publish to PyPI
 on:
   release:
     types: [published]
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Existing current-version tag on main to publish
+        required: true
+        type: string
 permissions:
   contents: read
 concurrency:
@@ -9,6 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
+    if: github.event_name == 'release' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     environment: pypi
@@ -16,11 +23,55 @@ jobs:
       id-token: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'release' && github.event.release.tag_name || inputs.release_tag }}
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install '.[dev]'
-      - run: python -m pytest tests/test_public_api.py tests/test_forecasters.py tests/test_validated_combination.py tests/test_observable_units.py
-      - run: python -m build
-      - run: python -m twine check dist/*
+      - name: Require the exact current-version tag already promoted to main
+        env:
+          RELEASE_TAG: ${{ github.event_name == 'release' && github.event.release.tag_name || inputs.release_tag }}
+        run: |
+          python - <<'PY'
+          import os
+          import pathlib
+          import re
+          import subprocess
+          import tomllib
+
+          tag = os.environ['RELEASE_TAG']
+          if not re.fullmatch(r'v\d+\.\d{2}\.\d{3}', tag):
+              raise SystemExit('A real vX.XX.XXX release tag is required')
+          if os.environ['GITHUB_EVENT_NAME'] == 'workflow_dispatch' and os.environ['GITHUB_REF'] != 'refs/heads/main':
+              raise SystemExit('Manual publication must run the main workflow')
+          def git(*args):
+              return subprocess.check_output(['git', *args], text=True).strip()
+          tagged = git('rev-parse', '--verify', f'refs/tags/{tag}^{{commit}}')
+          if git('rev-parse', 'HEAD') != tagged:
+              raise SystemExit('Checkout does not match the requested immutable tag')
+          subprocess.run(['git', 'merge-base', '--is-ancestor', tagged, 'origin/main'], check=True)
+          version = pathlib.Path('VERSION').read_text(encoding='utf-8').strip()
+          package = tomllib.loads(pathlib.Path('pyproject.toml').read_text(encoding='utf-8'))['project']
+          if package['name'] != 'forecastscope':
+              raise SystemExit('Only the forecastscope distribution may be published')
+          semver = '.'.join(str(int(part)) for part in version.split('.'))
+          if tag != 'v' + version or package['version'] != semver or git('show', 'origin/main:VERSION') != version:
+              raise SystemExit('Tag, package and current main versions must agree')
+          print(f'Publishing {package["name"]} {semver} from immutable tag {tag} ({tagged})')
+          PY
+      - name: Verify an existing public distribution before accepting an idempotent release
+        id: existing
+        run: python tools/check_existing_release.py --github-output "$GITHUB_OUTPUT"
+      - if: steps.existing.outputs.published != 'true'
+        run: python -m pip install '.[dev]'
+      - if: steps.existing.outputs.published != 'true'
+        run: python -m pytest tests/test_public_api.py tests/test_forecasters.py tests/test_validated_combination.py tests/test_observable_units.py tests/test_publication_guard.py
+      - if: steps.existing.outputs.published != 'true'
+        run: python -m build
+      - if: steps.existing.outputs.published != 'true'
+        run: python -m twine check dist/*
       - uses: pypa/gh-action-pypi-publish@release/v1
+        if: steps.existing.outputs.published != 'true'
+      - name: Verify the complete public wheel and source package against this immutable tag
+        run: python tools/check_existing_release.py --require-published

@@ -3,13 +3,13 @@
   "wheel_sha256": "34db7ac37f91ad82ff987712dfbc1e50137872949bd8e26cfd19896c3e312082",
   "wheel_bytes": 61927,
   "source_module_count": 19,
-  "source_seal_sha256": "6256734ca31c6349dbc20d35544ea40ca2e22a24349f8c540abd15f3abb9b837",
+  "source_seal_sha256": "97f6192aeec50b4bd3b2ddd6d81c70cf90d58b3d699fc038d04caf90c76df07e",
   "controls_sha256": {
-    "C7-provider15-grouped-builtwheel-green.json": "c9cdd3be0291aaff9a77947dc534bc9fe4810652e654822c5eaee6c087f53e8e",
-    "C8-provider15-grouped-builtwheel-green.json": "96e63aba7c54f8ba26dddb6194e11f95b4300e88f8c04c2fcfea38324b06fd25",
-    "C9-C10-C14-provider15-builtwheel-controls.json": "53526657a3e58e38ff4c112a0d120a4ac5e305267660470dd149bb4562463d4b",
-    "four-family-provider15-builtwheel-controls.json": "9d53b7646758b090afc58e3e8a52ef63d4b64448990285fb83cb2c01aa60fa65",
-    "nonlinear-seasonality-provider15-builtwheel-controls.json": "00141d837c4553e919fd7fcf7fe4183cb2fd44178bc503e410ceb723208a1f47"
+    "C7-provider15-grouped-builtwheel-green.json": "8c63e6e48fb0a0516d397e77582f4db0e33fb3d5f9fe7783b7538a92616b7a79",
+    "C8-provider15-grouped-builtwheel-green.json": "bfb6def932821a7c08573cd5ae76535eeca19a282eae9ef2060f3d27d6b24bfa",
+    "C9-C10-C14-provider15-builtwheel-controls.json": "01bc32590540a31d483f1b9f54efdad0445da224290b0ed22defb9894d7e9cc1",
+    "four-family-provider15-builtwheel-controls.json": "55a018c99618a8041c5648047c0348e9db0c863a99de6ad4603f5b186c0c7e48",
+    "nonlinear-seasonality-provider15-builtwheel-controls.json": "a7b43a2e7243b74552ac3a6eb9af36db65e1740276c0eab46c9d7cc08ed71cb6"
   },
   "compared_numeric_fields": 7363,
   "maximum_numeric_difference": 0.0,

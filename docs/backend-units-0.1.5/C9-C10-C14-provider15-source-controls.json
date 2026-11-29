@@ -2,10 +2,10 @@
   "state": "independent-observations",
   "version": "0.1.5",
   "sources": {
-    "D:\\_Repos\\Research_Caos\\CAOS_ForecastScope\\src\\forecastscope\\diagnostics\\causality.py": "98db620e9ce9ac0aa1265b48dabe8163d4b28a51ef1c83ac3c72b9b744c47895",
-    "D:\\_Repos\\Research_Caos\\CAOS_ForecastScope\\src\\forecastscope\\diagnostics\\changepoints.py": "8185e6677800bb54c20a52bb15f0eb78be3dcdc63e98269903733d2d8bf1ae9a",
-    "D:\\_Repos\\Research_Caos\\CAOS_ForecastScope\\src\\forecastscope\\diagnostics\\filters.py": "52964f974a068fed308d93bbc0aa2bfb7974efecbc991f91d80f05243c6bab4a",
-    "D:\\_Repos\\Research_Caos\\CAOS_ForecastScope\\src\\forecastscope\\diagnostics\\volatility.py": "250b504310fc780286dbbba70291d9b0261b3276069195a0b6631145308ad06d"
+    "source:forecastscope/diagnostics/causality.py": "98db620e9ce9ac0aa1265b48dabe8163d4b28a51ef1c83ac3c72b9b744c47895",
+    "source:forecastscope/diagnostics/changepoints.py": "8185e6677800bb54c20a52bb15f0eb78be3dcdc63e98269903733d2d8bf1ae9a",
+    "source:forecastscope/diagnostics/filters.py": "52964f974a068fed308d93bbc0aa2bfb7974efecbc991f91d80f05243c6bab4a",
+    "source:forecastscope/diagnostics/volatility.py": "250b504310fc780286dbbba70291d9b0261b3276069195a0b6631145308ad06d"
   },
   "fixture_f64_sha256": {
     "cause": "d30f944e96b4d5e3eaff1c4c20986073ba7e84a51c84b45174b5e4aebd4665c8",
