@@ -1,5 +1,5 @@
 {
-  "scope": "Machine paths are replaced by source/installed module identifiers without changing numeric observations or the original execution module digests. Dependent receipt SHA links are refreshed to portable bytes. The current docs/validation.json additionally records the separately reviewed IAAFT docstring-only source identity and post_review_hygiene notes; docs/backend-units-0.1.5/docstring-equivalence.json proves its numerical AST unchanged. Original execution seals keep their original source digests. This is not a new numerical run.",
+  "scope": "Execution receipts use portable source/installed module identifiers without changing numeric observations or original execution module digests. Dependent SHA links bind portable bytes. The current docs/validation.json status index separately maintains publication state/links and its reviewedIAAFTdoc-only source identity, proved in docstring-equivalence.json. Original execution seals keep original source identities. No original execution is relabeled as a new numerical run.",
   "raw_source_commit": "ba0241ff15db2d6a5c1f9861a2af188f14199613",
   "numeric_observations_identical": true,
   "receipts": [
@@ -144,7 +144,7 @@
     {
       "path": "docs/validation.json",
       "raw_sha256": "c97e7739ca17e5fc1cfa5c4a8507a1de800f2ace76b16987564ac20a1b144d29",
-      "portable_sha256": "d7d56ba47afaf1a99e9ffd34d48df58555db31ca494dfb86ab0f06354680f6f8",
+      "portable_sha256": "03b10f5b3e42cfb1a70929e7402655c71aab006ee9eaaeb3a57aa9665483ef61",
       "numeric_projection_sha256": "9476a3719523957622587a90156faed6051e9115df5178a96b4098dd4f5926eb"
     }
   ],

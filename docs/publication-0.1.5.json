@@ -1,0 +1,88 @@
+{
+  "state": "published registry files and immutable software archive verified",
+  "distribution": "forecastscope",
+  "version": "0.1.5",
+  "source_tag": "v0.01.005",
+  "source_commit": "d9d829d548fcb479a42c9d728a5c32dee7a2aaf0",
+  "candidate_ci": 46314284153,
+  "develop_ci": 46314552181,
+  "main_ci": 46314880137,
+  "publish_workflow": 46315236499,
+  "publish_attempts": 2,
+  "publication_retry_scope": "First upload succeeded; post-upload public JSON lookup returned a transient404. The successful second attempt verified existing complete distributions and skipped upload. No new release/version or duplicate archive was created.",
+  "verified_module_count": 19,
+  "index": "https://pypi.org/project/forecastscope/0.1.5/",
+  "distributions": [
+    {
+      "filename": "forecastscope-0.1.5-py3-none-any.whl",
+      "size": 61886,
+      "sha256": "18ac16162a3877143de5c2160a5174ee03e1b6524bbe200d49ef7fdae2786c38",
+      "upload_time": "2026-11-29T22:00:42.325858Z"
+    },
+    {
+      "filename": "forecastscope-0.1.5.tar.gz",
+      "size": 325357,
+      "sha256": "dc08007950ed7099d5e474078e9130f9c542f2cf2ebe9a1a4ded9812161d6c4d",
+      "upload_time": "2026-11-29T22:00:43.405943Z"
+    }
+  ],
+  "validation": {
+    "source_ci_warnings_retained": 44,
+    "source_ci_skips": 0,
+    "core_python_versions": [
+      "3.11",
+      "3.12"
+    ],
+    "core_tests_per_version": 71,
+    "core_optional_skips_per_version": 29,
+    "actual_current_built_wheel_tests": 221,
+    "built_wheel_warnings_retained": 17,
+    "built_wheel_skips": 0,
+    "publication_admission_controls": 25,
+    "independent_current_built_wheel_protocols": 5,
+    "independent_numeric_fields_unchanged": 7363,
+    "independent_boolean_null_fields_unchanged": 86,
+    "independent_maximum_numeric_difference": 0,
+    "official_wheel_and_sdist_match_exact_git_source": true,
+    "official_wheel_independent_execution": "passed: all19rawtag/wheel/installed modules exact; five freshly executed protocols",
+    "release_source_tests": 221,
+    "official_wheel_independent_seal_sha256": "1ead981d512ca469eb38c29f919b84e177d91c09c14cb17d1a996edc0ac26225",
+    "post_publication_admission_controls": 33,
+    "post_publication_registry_visibility_controls": 8,
+    "post_publication_retry_scope": "Only --require-published404 visibility is retried within a monotonic60second budget, including request time. Preflight404 remains immediate; other errors, digest and source mismatches fail immediately. This tool-only maintenance does not retag/re-upload0.1.5 or change its numerical sources."
+  },
+  "source_members_sha256": {
+    "forecastscope/__init__.py": "3b5f70e8a4923d0514ce51c90da9c066d25d050f0cbd47410c17c3ea5b4a25c8",
+    "forecastscope/api.py": "a38e0890176eaa1980a5bfb39fb852c00d17799f4901bb768805ec94ead4e830",
+    "forecastscope/forecasting.py": "3e92b93de74d4c44ca9956cab4f5cbb5e0b6d3781a962d197086e722826ae123",
+    "forecastscope/types.py": "223748654bfe59dc6579fb8b2e55f75856df244d9885149dc63ec0d7372e43cf",
+    "forecastscope/combinations/__init__.py": "95eae7e616908c6d993649984747d2c09f6026fb0f9b1ff4830153e2e1926a3b",
+    "forecastscope/combinations/context_memory.py": "738a34f04efbfa1246e73d71512189c3a5276ba9fdc13e907714cae139d7093f",
+    "forecastscope/combinations/validated.py": "d5baf809bb79bd5f1dd6f996741e40f8a5cd7fa6eaa86ff11dee54696a9edcfa",
+    "forecastscope/diagnostics/__init__.py": "0082636cf6110170eb52fa6f9067d34492aa21027772e19acc4030f49d195d46",
+    "forecastscope/diagnostics/autocorrelation.py": "6b2109a70adfd2db4881a3673592de95fcfcd33018a3fe4a7419b04b8c1003bd",
+    "forecastscope/diagnostics/causality.py": "98db620e9ce9ac0aa1265b48dabe8163d4b28a51ef1c83ac3c72b9b744c47895",
+    "forecastscope/diagnostics/changepoints.py": "8185e6677800bb54c20a52bb15f0eb78be3dcdc63e98269903733d2d8bf1ae9a",
+    "forecastscope/diagnostics/distribution.py": "91b933359db44f7e4437c002827aa1a1a1b72600e0dadb4fdf3a45332f44f963",
+    "forecastscope/diagnostics/filters.py": "52964f974a068fed308d93bbc0aa2bfb7974efecbc991f91d80f05243c6bab4a",
+    "forecastscope/diagnostics/fractal.py": "e8919bbccf9fabfb6d1670e08d48334a4f90d105869e068b1dc9df1a320a2555",
+    "forecastscope/diagnostics/nonlinear.py": "1b264c6564ac48addc04015dad4d340f9513e21e0b9730e869fc2fdecfb80926",
+    "forecastscope/diagnostics/seasonality.py": "99cb97f3d1d9d06e813e9f14556470cb9df7ca207068702f6ef38c4e9b9b8c67",
+    "forecastscope/diagnostics/sequence.py": "9a6779ea608e01cc908dd99c4a65298ab3766e1e500e04c9a306f5d07ed1c717",
+    "forecastscope/diagnostics/stationarity.py": "33da7c4c2b4f1426731a620becf5b1a2b6e9896dc98c8716298aed0ddce6090e",
+    "forecastscope/diagnostics/volatility.py": "250b504310fc780286dbbba70291d9b0261b3276069195a0b6631145308ad06d"
+  },
+  "software_archive": {
+    "state": "pass",
+    "software_doi": "10.5281/zenodo.24664158",
+    "record_id": 24664158,
+    "concept_id": "24664157",
+    "version": "v0.01.005",
+    "source_commit": "d9d829d548fcb479a42c9d728a5c32dee7a2aaf0",
+    "file_count": 105,
+    "archive_bytes": 388591,
+    "archive_md5": "5332b80a183e9f724f5c2de8c92f72a0",
+    "archive_sha256": "3ad5e6d73fcc46cf36ec9ee16855876eb8310045a50e21d4ede62a390c23b607",
+    "all_git_blobs_exact": true
+  }
+}
